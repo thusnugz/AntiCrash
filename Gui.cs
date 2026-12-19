@@ -7,7 +7,7 @@ namespace AntiCrash
     {
         private const KeyCode ToggleKey = KeyCode.F6;
 
-        private static bool _visible = true;
+        private static bool _visible = false;
         private static bool _cursorApplied;
         private static Rect _window = new Rect(40, 40, 220, 0);
         private static bool _rectInit;
